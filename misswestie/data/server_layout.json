@@ -1,0 +1,26 @@
+{
+  "THE LOBBY": [
+    {"name": "welcome", "tier": "B"},
+    {"name": "girl-code", "tier": "C"},
+    {"name": "updates", "tier": "B"},
+    {"name": "introductions", "tier": "A"},
+    {"name": "role-claim", "tier": "B"}
+  ],
+  "ARMANI CENTRAL": [
+    {"name": "chit-chat", "tier": "A"},
+    {"name": "social", "tier": "B"},
+    {"name": "mail", "tier": "B"}
+  ],
+  "MUSIC": [
+    {"name": "drops", "tier": "A"},
+    {"name": "collabs", "tier": "D"},
+    {"name": "producers", "tier": "D"},
+    {"name": "feedback", "tier": "D"},
+    {"name": "releases", "tier": "D"}
+  ],
+  "MANIACS CLUB": [
+    {"name": "the-stu", "tier": "A"},
+    {"name": "sound", "tier": "A"},
+    {"name": "mania-studio", "tier": "A"}
+  ]
+}
